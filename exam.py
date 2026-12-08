@@ -64,9 +64,13 @@ def check():
               for s in slots if key(s) == k and s["status"] != "open"]
     summary(f"exam: {len(slots)} slots · open {len(open_now)} · newly opened {len(opened)} · newly closed/full {len(closed)}")
     print(f"{len(slots)} slots, open {len(open_now)}, opened {len(opened)}, closed {len(closed)}")
-    if not (opened or closed):
+    daily = "--daily" in sys.argv
+    if not (opened or closed or daily):
         return
-    lines = ["📝 BUU Exit Exam — รอบสอบเปลี่ยน", f"🕒 เช็กเมื่อ {now}", ""]
+    head = "รอบสอบเปลี่ยน" if (opened or closed) else "สรุปประจำวัน"
+    lines = [f"📝 BUU Exit Exam — {head}", f"🕒 เช็กเมื่อ {now}", ""]
+    if not (opened or closed or open_now):
+        lines.append("ยังไม่มีรอบที่เปิดให้ลงทะเบียน")
     if opened:
         lines.append("🟢 เปิดใหม่:")
         lines += [f"• {s['date']} {s['time']} ว่าง {s['total'] - s['booked']}/{s['total']}" for s in opened]
