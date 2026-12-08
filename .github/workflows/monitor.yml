@@ -1,0 +1,24 @@
+name: monitor
+on:
+  schedule: [{cron: "17 * * * *"}]   # every hour
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: monitor
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: python monitor.py
+        env:
+          LINE_TOKEN: ${{ secrets.LINE_TOKEN }}
+          LINE_TO: ${{ secrets.LINE_TO }}
+      - if: always()
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add state.json && git commit -m "state: $(date -u +%FT%TZ)" && git push || echo "no change"
