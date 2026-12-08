@@ -8,28 +8,66 @@ on:
 permissions:
   contents: write
 concurrency: monitor
+
 jobs:
-  run:
+  fetch:
+    name: 1 · fetch posts
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
-      - run: python monitor.py collect
-      - name: commit archive
-        if: always()
+        with: {python-version: "3.12", cache: pip}
+      - name: install playwright
+        run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - name: collect (page plugin → posts/ + images)
+        run: python monitor.py collect
+      - name: list changes
+        run: git status --short
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collected
+          path: |
+            state.json
+            posts/
+            pending.json
+          if-no-files-found: ignore
+          include-hidden-files: true
+
+  archive:
+    name: 2 · archive to git
+    needs: fetch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: collected}
+      - name: commit + push
         run: |
           git config user.name "monitor-bot"
           git config user.email "monitor-bot@users.noreply.github.com"
           git add -A state.json posts; [ -f pending.json ] && git add pending.json
-          git diff --cached --quiet || { git commit -m "archive: $(TZ=Asia/Bangkok date +'%F %H:%M')" && git push; }
-      - name: notify LINE
-        run: python monitor.py notify
+          git status --short
+          if git diff --cached --quiet; then echo "no change" | tee -a $GITHUB_STEP_SUMMARY
+          else git commit -m "archive: $(TZ=Asia/Bangkok date +'%F %H:%M')" && git push
+               echo "archived: $(git show --stat --oneline HEAD | tail -1)" >> $GITHUB_STEP_SUMMARY; fi
+
+  notify:
+    name: 3 · notify LINE
+    needs: archive
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - name: pending posts
+        run: '[ -f pending.json ] && python3 -c "import json;[print(p[\"id\"],p[\"text\"][:80]) for p in json.load(open(\"pending.json\"))]" || echo none'
+      - name: push Flex (1 message)
+        run: python3 monitor.py notify
         env:
           LINE_TOKEN: ${{ secrets.LINE_TOKEN }}
           LINE_TO: ${{ secrets.LINE_TO }}
       - name: clear pending
         run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
           git ls-files --error-unmatch pending.json >/dev/null 2>&1 && git rm -q --cached pending.json
           git diff --cached --quiet || { git commit -m "sent" && git push; }

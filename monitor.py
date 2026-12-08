@@ -48,6 +48,13 @@ def fetch(browser, url):
     return r["name"], out
 
 
+def summary(line):
+    f = os.environ.get("GITHUB_STEP_SUMMARY")
+    if f:
+        with open(f, "a") as fh:
+            fh.write(line + "\n")
+
+
 def download(src, dest):
     req = urllib.request.Request(src, headers={"User-Agent": "Mozilla/5.0"})
     dest.write_bytes(urllib.request.urlopen(req, timeout=30).read())
@@ -59,6 +66,7 @@ def collect(seed):
     pending = json.loads(PENDING.read_text()) if PENDING.exists() else []
     now = dt.datetime.now(TZ)
     failed = False
+    summary("| page | posts seen | new | new images |\n|---|---|---|---|")
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for url in PAGES:
@@ -66,9 +74,10 @@ def collect(seed):
             try:
                 name, posts = fetch(browser, url)
             except Exception as e:
-                print(f"[{url}] fetch failed: {e}"); failed = True; continue
+                print(f"[{url}] fetch failed: {e}"); summary(f"| {url} | ❌ {e} | | |"); failed = True; continue
             new = [x for x in posts if x["id"] not in seen]
             print(f"[{name}] {len(posts)} posts, {len(new)} new")
+            summary(f"| {name} | {len(posts)} | {len(new)} | {sum(len(x['imgs']) for x in new)} |")
             for post in reversed(new):  # oldest first
                 d = POSTS / slug(url) / f"{now:%Y-%m-%d}_{post['id']}"
                 d.mkdir(parents=True, exist_ok=True)
@@ -119,7 +128,7 @@ def card(p, repo):
 
 def notify():
     if not PENDING.exists():
-        print("nothing pending"); return False
+        print("nothing pending"); summary("LINE: nothing new, no message sent"); return False
     pending = json.loads(PENDING.read_text())
     repo = os.environ["GITHUB_REPOSITORY"]
     token = os.environ["LINE_TOKEN"]
@@ -133,6 +142,7 @@ def notify():
             headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"})
         urllib.request.urlopen(req, timeout=20).read()
     print(f"sent {len(batch)} post(s) as 1 message to {len(targets)} target(s)")
+    summary(f"LINE: sent **{len(batch)}** post(s) as 1 Flex message to {len(targets)} target(s)")
     PENDING.unlink()
     return False
 
