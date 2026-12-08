@@ -1,0 +1,770 @@
+[
+ {
+  "date": "08 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "08 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "08 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "08 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "09 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "09 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "09 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "09 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "10 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "10 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "10 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "10 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "11 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "11 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "11 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "11 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "12 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "12 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "12 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "12 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "13 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "13 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "13 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "13 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "14 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "14 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "14 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 35,
+  "total": 35,
+  "link": ""
+ },
+ {
+  "date": "14 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "15 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "15 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "15 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "15 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "16 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "16 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "16 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "16 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "17 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "17 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "17 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "17 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "18 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "18 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "18 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 30,
+  "total": 30,
+  "link": ""
+ },
+ {
+  "date": "18 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "19 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "19 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "19 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "19 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "20 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "20 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "20 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "20 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "21 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "21 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "21 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "21 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "22 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "22 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "22 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "22 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "23 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "23 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "23 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "23 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "24 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "24 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "24 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "24 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "25 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "25 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "25 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "25 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "full",
+  "booked": 40,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "26 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "26 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "26 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "26 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "27 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "27 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "27 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "27 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "28 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "28 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 40,
+  "link": ""
+ },
+ {
+  "date": "28 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "28 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "29 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "open",
+  "booked": 16,
+  "total": 40,
+  "link": "https://exitexam.buu.ac.th/confirm/gJQB"
+ },
+ {
+  "date": "29 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "open",
+  "booked": 14,
+  "total": 40,
+  "link": "https://exitexam.buu.ac.th/confirm/p1NA"
+ },
+ {
+  "date": "29 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "open",
+  "booked": 34,
+  "total": 40,
+  "link": "https://exitexam.buu.ac.th/confirm/k03O"
+ },
+ {
+  "date": "29 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "open",
+  "booked": 13,
+  "total": 40,
+  "link": "https://exitexam.buu.ac.th/confirm/L4Ko"
+ },
+ {
+  "date": "30 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "30 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "30 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "30 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "31 December 2026",
+  "time": "09:00 - 10:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "31 December 2026",
+  "time": "10:30 - 11:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "31 December 2026",
+  "time": "13:30 - 14:40",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ },
+ {
+  "date": "31 December 2026",
+  "time": "15:00 - 16:10",
+  "status": "closed",
+  "booked": 0,
+  "total": 1,
+  "link": ""
+ }
+]
