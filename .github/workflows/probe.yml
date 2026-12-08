@@ -1,8 +1,0 @@
-name: probe
-on: workflow_dispatch
-jobs:
-  p:
-    runs-on: ubuntu-latest
-    steps:
-      - run: curl -sv -m 20 -o /dev/null https://exitexam.buu.ac.th/ 2>&1 | tail -15 || true
-      - run: curl -s -m 10 https://ipinfo.io/country || true
