@@ -1,6 +1,9 @@
 name: monitor
 on:
-  schedule: [{cron: "17 * * * *"}]   # every hour
+  schedule:
+    - cron: "30 1 * * *"   # 08:30 Asia/Bangkok
+    - cron: "0 6 * * *"    # 13:00
+    - cron: "0 11 * * *"   # 18:00
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,12 +16,20 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
-      - run: python monitor.py
-        env:
-          LINE_TOKEN: ${{ secrets.LINE_TOKEN }}
-          LINE_TO: ${{ secrets.LINE_TO }}
-      - if: always()
+      - run: python monitor.py collect
+      - name: commit archive
+        if: always()
         run: |
           git config user.name "monitor-bot"
           git config user.email "monitor-bot@users.noreply.github.com"
-          git add state.json && git commit -m "state: $(date -u +%FT%TZ)" && git push || echo "no change"
+          git add -A state.json posts pending.json 2>/dev/null || git add -A state.json posts
+          git diff --cached --quiet || { git commit -m "archive: $(TZ=Asia/Bangkok date +'%F %H:%M')" && git push; }
+      - name: notify LINE
+        run: python monitor.py notify
+        env:
+          LINE_TOKEN: ${{ secrets.LINE_TOKEN }}
+          LINE_TO: ${{ secrets.LINE_TO }}
+      - name: clear pending
+        run: |
+          git add -A pending.json
+          git diff --cached --quiet || { git commit -m "sent" && git push; }
